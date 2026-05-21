@@ -7,26 +7,24 @@ author_profile: true
 
 ---
 
-## Demos
-Try these models yourself!
+## Past Demos
+At one point you could try these models yourself. Deactivated due to AWS billing.
 
 <details>
 <summary><span style="font-size:16.0pt">Natural Language Processing</span></summary>
 
-<h3>Movie Review Sentiment <a href="http://ec2-18-216-26-152.us-east-2.compute.amazonaws.com/mrs_demo">▶️</a></h3> 
+<h3>Movie Review Sentiment</h3> 
 
-<a href="http://ec2-18-216-26-152.us-east-2.compute.amazonaws.com/mrs_demo">
-  <img src="https://mattingliswhalen.github.io/images/prestige.png">
-</a>
+
+<img src="https://mattingliswhalen.github.io/images/prestige.png">
+
 
 <br>
 
 A small project for me to learn how to deploy models to a server. 
 Here a simple bag-of-words model predicts the overall sentiment of a user-provided movie review. 
 
-<a href="http://ec2-18-216-26-152.us-east-2.compute.amazonaws.com/mrs_demo">
-Try it out yourself</a>
-or read more about the model at the
+Read more about the model at the
 <a href="https://github.com/MattInglisWhalen/MovieReviewSentiments">
 GitHub repository</a>!
 
@@ -37,16 +35,15 @@ GitHub repository</a>!
 <details>
 <summary><span style="font-size:16.0pt;">Curve Fitting</span></summary>
 
-<h3>MIW's AutoFit <a href="http://ec2-18-216-26-152.us-east-2.compute.amazonaws.com/MIWs_AutoFit_demo">▶️</a></h3>
+<h3>MIW's AutoFit</h3>
 
-<a href="http://ec2-18-216-26-152.us-east-2.compute.amazonaws.com/MIWs_AutoFit_demo">
-  <img src="https://ingliswhalen.files.wordpress.com/2023/11/64862-splash.png">
-</a>
+
+<img src="https://ingliswhalen.files.wordpress.com/2023/11/64862-splash.png">
+
 
 <br>
 Don't know which functional model best fits your 1D-data? MIW's AutoFit will let you know!
-This multiplatform GUI is compatible with Windows, MacOSX, and Ubuntu. An online demo 
-<a href="http://ec2-18-216-26-152.us-east-2.compute.amazonaws.com/MIWs_AutoFit_demo">is available here</a>.
+This multiplatform GUI is compatible with Windows, MacOSX, and Ubuntu.
 Downloads and implementation details are available
 <a href="https://github.com/MattInglisWhalen/MIW_AutoFit">
 in this GitHub repository</a>, or check out the tutorial
