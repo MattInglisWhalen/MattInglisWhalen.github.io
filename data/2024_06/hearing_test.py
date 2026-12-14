@@ -1,5 +1,5 @@
 """
-For the 2024_08 blog post "Comparing Classifier Performance -- Introduction to BEA"
+For the 2024_08 blog post "Comparing Classifier Performance -- An Investigation into to BEA"
 """
 # numerical analysis
 import numpy as np

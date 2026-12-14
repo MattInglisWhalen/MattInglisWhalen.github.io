@@ -9,16 +9,16 @@ redirect_from:
 ---
 
 I'm a Medical Physics researcher for internal radiation treatments of cancer. 
-I'm currently studying how to take quantum effects into account fow low-enrgy electron transport.
+I'm currently studying how to take quantum effects into account fow low-energy electron transport.
 
 My background is in theoretical physics, with my PhD specializing in Effective Field Theories of QCD.
-In addition to the software development involved with physics, I've completed various passion 
-projects, including a desktop app for curve-fitting, and a VR game 
-published on Steam.
+In addition to the usual software development involved with physics R&D, I've completed various passion 
+projects, including a desktop app for [curve-fitting](https://github.com/MattInglisWhalen/MIW_AutoFit), and a VR game 
+published [on Steam](https://steamcommunity.com/app/3207460).
 
 ### News:
 
-- July 2026 --- Was very cool to see the [800+ posters](https://studio.m-anage.com/aapm/2026am/meetingapp.cgi/Session/4789) at AAPM|COMP this year. Crazy to meet so many like-minded people.
+- July 2026 --- Was very cool to see the [800+ posters](https://studio.m-anage.com/aapm/2026am/meetingapp.cgi/Session/4789) at AAPM\|COMP this year. Crazy to meet so many like-minded people.
 - June 2026 --- I had a lot of fun presenting at this year's [CAP meeting](https://indico.global/event/15553/contributions/153671/attachments/73701/142922/MIW_CAP_Presentation_2026.pdf). Thanks to everyone that came out!
 - November 2025 --- I've got to keep this hush-hush, but we've got cool new images  ([1](https://mattingliswhalen.github.io/images/NewElectronTransport/far-field.png), [2](https://mattingliswhalen.github.io/images/NewElectronTransport/camera.png)) from our new electron transport algorithm
 - August 2025 --- I had an amazing trip to Sherbrooke to visit Leon Sanche [](). Story inside!

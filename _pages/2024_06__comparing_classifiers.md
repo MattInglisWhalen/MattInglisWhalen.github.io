@@ -1,5 +1,5 @@
 ---
-title: 'Comparing Classifier Performance -- Introduction to BEA'
+title: 'Comparing Classifier Performance -- an Investigation into BEA'
 date: 2024-10-16
 permalink: /blog/2024-10-16--Comparing-N-vs-M-Classifiers
 author_profile: true
