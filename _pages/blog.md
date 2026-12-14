@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 
-2024-10 [Comparing Classifier Performance -- Introduction to BEA](https://mattingliswhalen.github.io/blog/2024-10-16--Comparing-N-vs-M-Classifiers)
+2024-10 [Comparing Classifer Performance -- an Investigation into BEA](https://mattingliswhalen.github.io/blog/2024-10-16--Comparing-N-vs-M-Classifiers)
 <p style="text-align:center;">
 <a href="https://mattingliswhalen.github.io/blog/2024-10-16--Comparing-N-vs-M-Classifiers">
 <img src="https://raw.githubusercontent.com/MattInglisWhalen/MattInglisWhalen.github.io/refs/heads/main/images/BinaryEquivalentAccuracy/hearing_experiment_acc_bea.png" width="500">

@@ -9,15 +9,21 @@ redirect_from:
 ---
 
 I'm a Medical Physics researcher for internal radiation treatments of cancer. 
+I'm currently studying how to take quantum effects into account fow low-enrgy electron transport.
+
 My background is in theoretical physics, with my PhD specializing in Effective Field Theories of QCD.
 In addition to the software development involved with physics, I've completed various passion 
-projects from my "hobby programming", including a desktop app for curve-fitting, and a VR game 
+projects, including a desktop app for curve-fitting, and a VR game 
 published on Steam.
 
 ### News:
 
+- July 2026 --- Was very cool to see the [800+ posters](https://studio.m-anage.com/aapm/2026am/meetingapp.cgi/Session/4789) at AAPM|COMP this year. Crazy to meet so many like-minded people.
+- June 2026 --- I had a lot of fun presenting at this year's [CAP meeting](https://indico.global/event/15553/contributions/153671/attachments/73701/142922/MIW_CAP_Presentation_2026.pdf). Thanks to everyone that came out!
+- November 2025 --- I've got to keep this hush-hush, but we've got cool new images  ([1](https://mattingliswhalen.github.io/images/NewElectronTransport/far-field.png), [2](https://mattingliswhalen.github.io/images/NewElectronTransport/camera.png)) from our new electron transport algorithm
+- August 2025 --- I had an amazing trip to Sherbrooke to visit Leon Sanche [](). Story inside!
 - February 2025 --- I've accepted a Postdoctoral Fellowship at the [Carleton Laboratory for Radiation Physics](https://physics.carleton.ca/clrp/home). Good to be back!
-- October 2024 --- I've put out a new blog post called [Comparing Classifer Perforance -- and Introduction to BEA](https://mattingliswhalen.github.io/blog/2024-10-16--Comparing-N-vs-M-Classifiers) where I grapple with the problem of comparing the performance of classification models when their class cardinalities differ.
+- October 2024 --- I've put out a new blog post called [Comparing Classifer Performance -- an Investigation into BEA](https://mattingliswhalen.github.io/blog/2024-10-16--Comparing-N-vs-M-Classifiers) where I grapple with the problem of comparing the performance of classification models when their class cardinalities differ.
 - April 2024 --- My R package [ClusterByDensity](https://github.com/MattInglisWhalen/ClusterByDensity) can now be used to find clusters in 2D point-spread datasets. Read about it [here](https://mattingliswhalen.github.io/blog/2024-04-08--2D-Clusters)!
 - December 2023 --- I've uploaded my DataCamp [final project](https://github.com/MattInglisWhalen/RecipeSiteTraffic) that goes through the entire pipeline of data cleaning, exploratory analysis, model building, and model appraisal.
 - November 2023 --- [Tutorial pages](https://mattingliswhalen.github.io/MIWs_AutoFit_Tutorial_1/) for MIW's AutoFit are now live.
